@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trading VIP Togo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">JEPH PCS TRADING VIP</div>
+        <div class="nav-links">
+            <a href="#offres">Tarifs</a>
+            <a href="#formation">Formation</a>
+            <a href="#" class="btn-login">Mon Compte</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Maîtrisez les Marchés Financiers</h1>
+        <p>Rejoignez la communauté de traders au Togo et recevez nos signaux VIP quotidiennement.</p>
+        <a href="#offres" class="btn-cta">Commencer Maintenant</a>
+    </header>
+
+    <section id="offres" class="pricing-container">
+        <div class="price-card">
+            <h3>Membre Public</h3>
+            <div class="price">0 FCFA <span>/mois</span></div>
+            <ul>
+                <li>Accès au canal Telegram Public</li>
+                <li>Analyses hebdo gratuites</li>
+            </ul>
+            <a href="login.html" class="btn-login">Créer Mon Compte </a>
+        </div>
+
+        <div class="price-card featured">
+            <h3>Elite VIP</h3>
+            <div class="price">40.000 FCFA <span>/mois</span></div>
+            <ul>
+                <li>3 à 5 Signaux par jour</li>
+                <li>Formation Vidéo Complète</li>
+                <li>Coaching privé</li>
+            </ul>
+            <a href="checkout.html" class="btn-login-full">Devenir VIP</a>
+        </div>
+    </section>
+
+    <section class="member-zone">
+        <h2 class="section-title">Tableau de Bord VIP</h2>
+        <div class="dashboard-grid">
+            <div class="chart-box">
+                <div id="tradingview_chart"></div>
+                <script src="https://s3.tradingview.com/tv.js"></script>
+                <script>
+                    new TradingView.widget({
+                        "autosize": true, "symbol": "FX:EURUSD",
+                        "interval": "D", "timezone": "Africa/Lome",
+                        "theme": "dark", "style": "1", "locale": "fr",
+                        "container_id": "tradingview_chart"
+                    });
+                </script>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="signal-card">
+                    <div class="signal-header"><strong>EUR/USD</strong><span class="buy-badge">ACHAT</span></div>
+                    <p>Entrée: 1.0850 | TP: 1.0920</p>
+                </div>
+                <div class="training-card">
+                    <div class="icon-play">▶️</div>
+                    <div><strong>Formation Module 2</strong><p>Analyse Technique</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>&copy; 2026 Lome Trading Services</footer>
+
+</body>
+</html>
